@@ -1,12 +1,143 @@
 {
-    "schemaVersion": 3,
-    "updatedAt": "2026-12-08T02:52:09.545650Z",
+    "schemaVersion": 4,
+    "updatedAt": "2026-12-08T12:13:27.902252Z",
+    "taxonomyNodes": [
+        {
+            "id": "goal-boards-cbse",
+            "parentId": null,
+            "name": "Boards CBSE",
+            "code": "CBSE",
+            "depth": 0,
+            "accentColorHex": "#38BDF8"
+        },
+        {
+            "id": "goal-cuet",
+            "parentId": null,
+            "name": "CUET",
+            "code": "CUET",
+            "depth": 0,
+            "accentColorHex": "#14B8A6"
+        },
+        {
+            "id": "goal-computer-science-1d4f",
+            "parentId": null,
+            "name": "Computer Science",
+            "code": "CS",
+            "depth": 0,
+            "accentColorHex": "#EF4444"
+        },
+        {
+            "id": "goal-cyber-security-c8e1",
+            "parentId": "goal-computer-science-1d4f",
+            "name": "Cyber Security",
+            "code": "CS",
+            "depth": 0,
+            "accentColorHex": "#EF4444"
+        },
+        {
+            "id": "goal-game-development-6cd7",
+            "parentId": null,
+            "name": "Game Development",
+            "code": "GD",
+            "depth": 0,
+            "accentColorHex": "#22C55E"
+        },
+        {
+            "id": "goal-godot-game-devel-45d7",
+            "parentId": "goal-game-development-6cd7",
+            "name": "Godot Game Development",
+            "code": "GG",
+            "depth": 0,
+            "accentColorHex": "#6B72FF"
+        },
+        {
+            "id": "goal-iit-jee",
+            "parentId": null,
+            "name": "IIT-JEE",
+            "code": "JEE",
+            "depth": 0,
+            "accentColorHex": "#6B72FF"
+        },
+        {
+            "id": "goal-neet",
+            "parentId": null,
+            "name": "NEET",
+            "code": "MED",
+            "depth": 0,
+            "accentColorHex": "#22C55E"
+        },
+        {
+            "id": "goal-schools",
+            "parentId": null,
+            "name": "Schools & State Boards",
+            "code": "SCH",
+            "depth": 0,
+            "accentColorHex": "#F59E0B"
+        },
+        {
+            "id": "goal-upsc",
+            "parentId": null,
+            "name": "UPSC",
+            "code": "UPSC",
+            "depth": 0,
+            "accentColorHex": "#EC4899"
+        },
+        {
+            "id": "goal-unity-game-devel-f279",
+            "parentId": "goal-game-development-6cd7",
+            "name": "Unity Game Development",
+            "code": "UG",
+            "depth": 0,
+            "accentColorHex": "#6B72FF"
+        },
+        {
+            "id": "goal-sch-c12",
+            "parentId": "goal-schools",
+            "name": "Class 12",
+            "code": "C12",
+            "depth": 1,
+            "accentColorHex": "#F59E0B"
+        },
+        {
+            "id": "goal-jee-adv",
+            "parentId": "goal-iit-jee",
+            "name": "Dropper & JEE Advanced",
+            "code": "ADV",
+            "depth": 1,
+            "accentColorHex": "#A855F7"
+        },
+        {
+            "id": "goal-sch-c12-sci",
+            "parentId": "goal-sch-c12",
+            "name": "Science",
+            "code": "SCI",
+            "depth": 2,
+            "accentColorHex": "#38BDF8"
+        },
+        {
+            "id": "goal-sch-c12-sci-jac",
+            "parentId": "goal-sch-c12-sci",
+            "name": "Jharkhand State Board (JAC)",
+            "code": "JAC",
+            "depth": 3,
+            "accentColorHex": "#22C55E"
+        },
+        {
+            "id": "goal-sch-c12-sci-jac-27",
+            "parentId": "goal-sch-c12-sci-jac",
+            "name": "Target 2027",
+            "code": "T27",
+            "depth": 4,
+            "accentColorHex": "#EC4899"
+        }
+    ],
     "batches": [
         {
             "id": "batch-lakshya-jee-2027",
             "title": "Lakshya JEE 2027",
             "subtitle": "Complete Class 12 IIT-JEE Physics, Mathematics & Chemistry",
             "examGoal": "IIT-JEE",
+            "examGoalId": "goal-iit-jee",
             "languageMedium": "Hinglish",
             "isEnrolled": true,
             "isPaid": false,
@@ -20,25 +151,31 @@
                     "id": "lakshya-ph",
                     "code": "Ph",
                     "name": "Physics",
+                    "accentColorHex": "#1E40AF",
                     "playlistUrl": "https://youtube.com/playlist?list=PLBM-bg7ios3M&si=OUt9refZJNfbX2kl",
                     "thumbnailUrl": "",
-                    "chapters": []
+                    "chapters": [],
+                    "subTopics": []
                 },
                 {
                     "id": "lakshya-ma",
                     "code": "Ma",
                     "name": "Mathematics",
+                    "accentColorHex": "#1E40AF",
                     "playlistUrl": "https://youtube.com/playlist?list=PLTra3GyZzbzM&si=tlPHEqvLzPvaOGXI",
                     "thumbnailUrl": "",
-                    "chapters": []
+                    "chapters": [],
+                    "subTopics": []
                 },
                 {
                     "id": "lakshya-ch",
                     "code": "Ch",
                     "name": "Chemistry",
+                    "accentColorHex": "#1E40AF",
                     "playlistUrl": "https://youtube.com/playlist?list=PLE1ETHlM7BOY&si=9UutdXlepLGJTPde",
                     "thumbnailUrl": "",
-                    "chapters": []
+                    "chapters": [],
+                    "subTopics": []
                 }
             ]
         },
@@ -47,6 +184,7 @@
             "title": "Vijeta 2026",
             "subtitle": "Boards CBSE Class 12 Complete Revision & Board Exam Prep",
             "examGoal": "Boards CBSE",
+            "examGoalId": "goal-boards-cbse",
             "languageMedium": "Hinglish",
             "isEnrolled": false,
             "isPaid": false,
@@ -60,25 +198,31 @@
                     "id": "vijeta-ph",
                     "code": "Ph",
                     "name": "Physics",
+                    "accentColorHex": "#1E40AF",
                     "playlistUrl": "https://youtube.com/playlist?list=PL2xF3HCNxGM_hdFPf4epJHTasR3g2usCu&si=wmW3Z0NVztpmIwZJ",
                     "thumbnailUrl": "",
-                    "chapters": []
+                    "chapters": [],
+                    "subTopics": []
                 },
                 {
                     "id": "vijeta-ma",
                     "code": "Ma",
                     "name": "Mathematics",
+                    "accentColorHex": "#1E40AF",
                     "playlistUrl": "https://youtube.com/playlist?list=PL2xF3HCNxGM_7zmbUnUDSb8TrY2wopp5q&si=m3X4JTrhH9Tadqd9",
                     "thumbnailUrl": "",
-                    "chapters": []
+                    "chapters": [],
+                    "subTopics": []
                 },
                 {
                     "id": "vijeta-ch",
                     "code": "Ch",
                     "name": "Chemistry",
+                    "accentColorHex": "#1E40AF",
                     "playlistUrl": "https://youtube.com/playlist?list=PL2xF3HCNxGM-CPwmiTmk8ys07WM2Na898&si=XDCHw6qcG5JWGgJW",
                     "thumbnailUrl": "",
-                    "chapters": []
+                    "chapters": [],
+                    "subTopics": []
                 }
             ]
         },
@@ -87,10 +231,11 @@
             "title": "Manzil 2026",
             "subtitle": "IIT-JEE One-Shot & High-Yield Problem Solving Series",
             "examGoal": "IIT-JEE",
+            "examGoalId": "goal-iit-jee",
             "languageMedium": "Hinglish",
             "isEnrolled": false,
-            "isPaid": true,
-            "priceLabel": "₹2,499",
+            "isPaid": false,
+            "priceLabel": "Free",
             "startDate": "2026-11-20",
             "endDate": "2027-04-30",
             "thumbnailUrl": "",
@@ -100,523 +245,1705 @@
                     "id": "manzil-ph",
                     "code": "Ph",
                     "name": "Physics",
+                    "accentColorHex": "#1E40AF",
                     "playlistUrl": "https://youtube.com/playlist?list=PLxyGaR3hEy3gYPGsrnKx-XAi3yV6rocEx&si=IC-EFhBo1jK6tJm_",
                     "thumbnailUrl": "",
-                    "chapters": []
+                    "chapters": [],
+                    "subTopics": []
                 },
                 {
                     "id": "manzil-ma",
                     "code": "Ma",
                     "name": "Mathematics",
+                    "accentColorHex": "#1E40AF",
                     "playlistUrl": "https://youtube.com/playlist?list=PLxyGaR3hEy3hJnlzYRfM6-sFuIEj0WRoC&si=tn3VklsjKh8i2vuj",
                     "thumbnailUrl": "",
-                    "chapters": []
+                    "chapters": [],
+                    "subTopics": []
                 },
                 {
                     "id": "manzil-pc",
                     "code": "Pc",
                     "name": "Physical Chemistry",
+                    "accentColorHex": "#1E40AF",
                     "playlistUrl": "https://youtube.com/playlist?list=PLxyGaR3hEy3hVmPjmool3j3U78cTYxYq-&si=ZeljoyplrXSRsuzf",
                     "thumbnailUrl": "",
-                    "chapters": []
+                    "chapters": [],
+                    "subTopics": []
                 },
                 {
                     "id": "manzil-ic",
                     "code": "Ic",
                     "name": "Inorganic Chemistry",
+                    "accentColorHex": "#1E40AF",
                     "playlistUrl": "https://youtube.com/playlist?list=PLxyGaR3hEy3hUTwPWVhqBOR0l_1o3vyCs&si=Tg1Y20VxXgpo8lZi",
                     "thumbnailUrl": "",
-                    "chapters": []
+                    "chapters": [],
+                    "subTopics": []
                 },
                 {
                     "id": "manzil-oc",
                     "code": "Oc",
                     "name": "Organic Chemistry",
+                    "accentColorHex": "#1E40AF",
                     "playlistUrl": "https://youtube.com/playlist?list=PLxyGaR3hEy3jWivnsFTb5uvzpHZK3qvDj&si=yBGp8xcLqnwiV-z4",
                     "thumbnailUrl": "",
-                    "chapters": []
+                    "chapters": [],
+                    "subTopics": []
                 }
             ]
         },
         {
-            "id": "batch-godot-developmen-0f8b",
-            "title": "Godot Development",
-            "subtitle": "Learning Godot From Zero To with 4 real world project",
-            "examGoal": "IIT-JEE",
+            "id": "batch-bug-bounty-f50d",
+            "title": "Bug Bounty",
+            "subtitle": "Nothing",
+            "examGoal": "Computer Science",
+            "examGoalId": "goal-computer-science-1d4f",
             "languageMedium": "Hinglish",
             "isEnrolled": true,
             "isPaid": false,
             "priceLabel": "Free",
             "startDate": "2026-11-01",
             "endDate": "2027-05-31",
-            "thumbnailUrl": "https://i.ytimg.com/vi/61FXlQx9Kfg/hqdefault.jpg?sqp=-oaymwEXCNACELwBSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLB4Mj5df11_saffZytTp1XhqlzPrA",
+            "thumbnailUrl": "https://i.ytimg.com/vi/4gR-W-cx9tE/hqdefault.jpg?sqp=-oaymwEXCNACELwBSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAXxHfypowpe475THgikCFk4cJvEQ",
             "localCoverUri": null,
             "subjects": [
                 {
-                    "id": "subj-ph-a86d",
-                    "code": "Ph",
-                    "name": "Physics",
-                    "playlistUrl": "https://youtube.com/playlist?list=PLdvQ6Wg5aND0&si=qrVpX4whgmpmVuNw",
+                    "id": "subj-bg-140c",
+                    "code": "BG",
+                    "name": "Bug Bounty",
+                    "accentColorHex": "#1E40AF",
+                    "playlistUrl": "https://youtube.com/playlist?list=PLOJR6EhNalnu7hgxu7QhA9GrF9i23JX9A&si=CsdhrDHLZn4aAg_W",
                     "thumbnailUrl": "",
                     "chapters": [
                         {
-                            "id": "ch-ch-01-30ea",
+                            "id": "ch-ch-01-8866",
                             "number": "CH - 01",
-                            "title": "Godot (game engine)",
+                            "title": "Bug bounty program",
                             "items": [
                                 {
-                                    "id": "lec-61FXlQx9Kfg",
+                                    "id": "lec-4gR-W-cx9tE",
                                     "type": "Lecture",
-                                    "title": "Godot 4 Game Development Full Course #1 — Course Intro: 4 Games, Zero to Published",
+                                    "title": "Day-1 What is Bug Bounty & How To Get Started - Bug Bounty Free Course [ Hindi ]",
                                     "date": "08 Dec 2026",
-                                    "duration": "6m",
-                                    "youtubeVideoId": "61FXlQx9Kfg",
-                                    "youtubeUrl": "https://www.youtube.com/watch?v=61FXlQx9Kfg",
+                                    "duration": "1h 26m",
+                                    "youtubeVideoId": "4gR-W-cx9tE",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=4gR-W-cx9tE",
                                     "localVideoUri": null,
                                     "pdfUrl": null,
-                                    "thumbnailUrl": "https://i.ytimg.com/vi/61FXlQx9Kfg/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB-0vA3jy9Y6elImM01aFFIBrZRug",
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/4gR-W-cx9tE/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDW2TE5HiSkAcuZKIcOhdVC9YKrew",
                                     "description": "",
                                     "scheduledDate": "",
                                     "scheduledTime": "",
                                     "chapters": [],
                                     "mcqs": []
                                 }
-                            ]
+                            ],
+                            "subChapters": []
                         },
                         {
-                            "id": "ch-ch-02-c839",
+                            "id": "ch-ch-02-b4a5",
                             "number": "CH - 02",
-                            "title": "Blender (software)",
+                            "title": "Heartbleed",
                             "items": [
                                 {
-                                    "id": "lec-R1bV9WpF6xQ",
+                                    "id": "lec-At4S7iHi7a4",
                                     "type": "Lecture",
-                                    "title": "Godot 4 Tutorial in Hindi #2: Install, Editor Tour + First Scene",
+                                    "title": "Day-2 How To Choose Right Target For Bug Bounty - Bug Bounty Free Course [ Hindi ]",
                                     "date": "08 Dec 2026",
-                                    "duration": "14m",
-                                    "youtubeVideoId": "R1bV9WpF6xQ",
-                                    "youtubeUrl": "https://www.youtube.com/watch?v=R1bV9WpF6xQ",
+                                    "duration": "1h 31m",
+                                    "youtubeVideoId": "At4S7iHi7a4",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=At4S7iHi7a4",
                                     "localVideoUri": null,
                                     "pdfUrl": null,
-                                    "thumbnailUrl": "https://i.ytimg.com/vi/R1bV9WpF6xQ/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA9Cv0GhbxWxLp4bPr_nvTGMPD4Wg",
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/At4S7iHi7a4/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDxXGZTEZmV1J5DFddI3rQp3gOH5w",
                                     "description": "",
                                     "scheduledDate": "",
                                     "scheduledTime": "",
                                     "chapters": [],
                                     "mcqs": []
                                 }
-                            ]
+                            ],
+                            "subChapters": []
                         },
                         {
-                            "id": "ch-ch-03-c9ad",
+                            "id": "ch-ch-03-c9d4",
                             "number": "CH - 03",
-                            "title": "GlTF",
+                            "title": "Android Pentesting Lab Setup",
                             "items": [
                                 {
-                                    "id": "lec-ewuUi5t6KYg",
+                                    "id": "lec-zo5SxzI5bHU",
                                     "type": "Lecture",
-                                    "title": "Godot 4 Tutorial #3 — Nodes, Scene Tree, Parent + Child, Instancing | Game Dev Course",
+                                    "title": "Android Pentesting Lab Setup - Bug Bounty Free Course [ Hindi ]",
                                     "date": "08 Dec 2026",
-                                    "duration": "15m",
-                                    "youtubeVideoId": "ewuUi5t6KYg",
-                                    "youtubeUrl": "https://www.youtube.com/watch?v=ewuUi5t6KYg",
+                                    "duration": "1h 16m",
+                                    "youtubeVideoId": "zo5SxzI5bHU",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=zo5SxzI5bHU",
                                     "localVideoUri": null,
                                     "pdfUrl": null,
-                                    "thumbnailUrl": "https://i.ytimg.com/vi/ewuUi5t6KYg/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDK9dKzR53YlHdsRs9ptQch2z_4jw",
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/zo5SxzI5bHU/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBb0oyL3YAAl3DcZzPwzoKK3wT3dg",
                                     "description": "",
                                     "scheduledDate": "",
                                     "scheduledTime": "",
                                     "chapters": [],
                                     "mcqs": []
                                 }
-                            ]
+                            ],
+                            "subChapters": []
                         },
                         {
-                            "id": "ch-ch-04-4a06",
+                            "id": "ch-ch-04-7b2b",
                             "number": "CH - 04",
-                            "title": "Godot Tutorial GDScript",
+                            "title": "Nintendo Switch",
                             "items": [
                                 {
-                                    "id": "lec-cGfu_OQ0yHw",
+                                    "id": "lec-C6_6Q9xJ8Nk",
                                     "type": "Lecture",
-                                    "title": "Godot 4 Tutorial #4 — GDScript Part 1: Variables, Functions, print | Game Dev Course",
+                                    "title": "Using Emulator To Setup Android Pentesting Lab Part 2 - Bug Bounty Free Course [ Hindi ]",
                                     "date": "08 Dec 2026",
-                                    "duration": "15m",
-                                    "youtubeVideoId": "cGfu_OQ0yHw",
-                                    "youtubeUrl": "https://www.youtube.com/watch?v=cGfu_OQ0yHw",
+                                    "duration": "1h 28m",
+                                    "youtubeVideoId": "C6_6Q9xJ8Nk",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=C6_6Q9xJ8Nk",
                                     "localVideoUri": null,
                                     "pdfUrl": null,
-                                    "thumbnailUrl": "https://i.ytimg.com/vi/cGfu_OQ0yHw/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBPPGAiW3tUI8tJYK0VafZUzxCE_w",
-                                    "description": "",
-                                    "scheduledDate": "",
-                                    "scheduledTime": "",
-                                    "chapters": [],
-                                    "mcqs": []
-                                },
-                                {
-                                    "id": "lec-q_VlYfBPwMY",
-                                    "type": "Lecture",
-                                    "title": "Godot 4 Tutorial #5 — GDScript Part 2: if/else, Loops, Arrays, _process | Game Dev",
-                                    "date": "08 Dec 2026",
-                                    "duration": "15m",
-                                    "youtubeVideoId": "q_VlYfBPwMY",
-                                    "youtubeUrl": "https://www.youtube.com/watch?v=q_VlYfBPwMY",
-                                    "localVideoUri": null,
-                                    "pdfUrl": null,
-                                    "thumbnailUrl": "https://i.ytimg.com/vi/q_VlYfBPwMY/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBHsycty6Vug-V7oXqf9TlHsa-9Ww",
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/C6_6Q9xJ8Nk/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA-IJg0N_yRwlqE1e08gUOTZVkokA",
                                     "description": "",
                                     "scheduledDate": "",
                                     "scheduledTime": "",
                                     "chapters": [],
                                     "mcqs": []
                                 }
-                            ]
+                            ],
+                            "subChapters": []
                         },
                         {
-                            "id": "ch-ch-05-f7a6",
+                            "id": "ch-ch-05-b6f7",
                             "number": "CH - 05",
-                            "title": "Blender (software)",
+                            "title": "Business models for open-source software",
                             "items": [
                                 {
-                                    "id": "lec-VVuJ6p5-f-c",
+                                    "id": "lec-p75KKCP6lfc",
                                     "type": "Lecture",
-                                    "title": "Godot 4 Tutorial #6 — Input and Movement: Input Map, Arrow Keys, clamp | Game Dev",
+                                    "title": "Day-3 OWASP Top 10, Broken Web Application & Metasploitable  - Bug Bounty Free Course [ Hindi ]",
                                     "date": "08 Dec 2026",
-                                    "duration": "15m",
-                                    "youtubeVideoId": "VVuJ6p5-f-c",
-                                    "youtubeUrl": "https://www.youtube.com/watch?v=VVuJ6p5-f-c",
+                                    "duration": "1h 11m",
+                                    "youtubeVideoId": "p75KKCP6lfc",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=p75KKCP6lfc",
                                     "localVideoUri": null,
                                     "pdfUrl": null,
-                                    "thumbnailUrl": "https://i.ytimg.com/vi/VVuJ6p5-f-c/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCPfOOiLdeo4htU4tBOcFFsdPLN4Q",
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/p75KKCP6lfc/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBwEJbzS4bTe3sM_o7V2A-nNd8vbQ",
                                     "description": "",
                                     "scheduledDate": "",
                                     "scheduledTime": "",
                                     "chapters": [],
                                     "mcqs": []
                                 }
-                            ]
+                            ],
+                            "subChapters": []
                         },
                         {
-                            "id": "ch-ch-06-9ad8",
+                            "id": "ch-ch-06-67e0",
                             "number": "CH - 06",
-                            "title": "Godot Game Tutorial Catch",
+                            "title": "Burp Suite In-Depth Tutorial",
                             "items": [
                                 {
-                                    "id": "lec-EvupdwWWvJk",
+                                    "id": "lec-07vLcnhdC5I",
                                     "type": "Lecture",
-                                    "title": "Godot 4 Game Tutorial #7 — Catch the Fruit Part 1: Basket, Timer, Spawning | Game Dev",
+                                    "title": "Day-4 Burp Suite In-Depth Tutorial - Bug Bounty Free Course [ Hindi ]",
                                     "date": "08 Dec 2026",
-                                    "duration": "16m",
-                                    "youtubeVideoId": "EvupdwWWvJk",
-                                    "youtubeUrl": "https://www.youtube.com/watch?v=EvupdwWWvJk",
+                                    "duration": "1h 43m",
+                                    "youtubeVideoId": "07vLcnhdC5I",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=07vLcnhdC5I",
                                     "localVideoUri": null,
                                     "pdfUrl": null,
-                                    "thumbnailUrl": "https://i.ytimg.com/vi/EvupdwWWvJk/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDJqVCLEmq5EVSxv4LJWF8pNrlPmw",
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/07vLcnhdC5I/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAGt84mnBTHRdzcgbmh8lzg3a088Q",
                                     "description": "",
                                     "scheduledDate": "",
                                     "scheduledTime": "",
                                     "chapters": [],
                                     "mcqs": []
                                 }
-                            ]
+                            ],
+                            "subChapters": []
                         },
                         {
-                            "id": "ch-ch-07-49ef",
+                            "id": "ch-ch-07-03c6",
                             "number": "CH - 07",
-                            "title": "Blender (software)",
+                            "title": "Elite Dangerous",
                             "items": [
                                 {
-                                    "id": "lec-pv7k_iNr-wE",
+                                    "id": "lec-EkRJnr1e4tk",
                                     "type": "Lecture",
-                                    "title": "Godot 4 Tutorial in Hindi #8: Catch the Fruit Part 2 — Collision, Area2D, Signals",
+                                    "title": "Day-5 Live Recon For Gathering All Information  - Bug Bounty Free Course [ Hindi ]",
                                     "date": "08 Dec 2026",
-                                    "duration": "14m",
-                                    "youtubeVideoId": "pv7k_iNr-wE",
-                                    "youtubeUrl": "https://www.youtube.com/watch?v=pv7k_iNr-wE",
+                                    "duration": "1h 28m",
+                                    "youtubeVideoId": "EkRJnr1e4tk",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=EkRJnr1e4tk",
                                     "localVideoUri": null,
                                     "pdfUrl": null,
-                                    "thumbnailUrl": "https://i.ytimg.com/vi/pv7k_iNr-wE/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDRL_FtOJL5ArRnXC679u5RB89ePQ",
-                                    "description": "",
-                                    "scheduledDate": "",
-                                    "scheduledTime": "",
-                                    "chapters": [],
-                                    "mcqs": []
-                                },
-                                {
-                                    "id": "lec-uisPNFMyWIo",
-                                    "type": "Lecture",
-                                    "title": "Godot 4 Tutorial in Hindi #9: Catch the Fruit Part 3 — Score, Lives, Game Over",
-                                    "date": "08 Dec 2026",
-                                    "duration": "15m",
-                                    "youtubeVideoId": "uisPNFMyWIo",
-                                    "youtubeUrl": "https://www.youtube.com/watch?v=uisPNFMyWIo",
-                                    "localVideoUri": null,
-                                    "pdfUrl": null,
-                                    "thumbnailUrl": "https://i.ytimg.com/vi/uisPNFMyWIo/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBhVectyH4LPuadMnAcHEG-O1Nc3Q",
-                                    "description": "",
-                                    "scheduledDate": "",
-                                    "scheduledTime": "",
-                                    "chapters": [],
-                                    "mcqs": []
-                                },
-                                {
-                                    "id": "lec-n7XoPtnU3Jk",
-                                    "type": "Lecture",
-                                    "title": "Godot 4 Tutorial in Hindi #10: Catch the Fruit Part 4 — Sound, Music, Play Again",
-                                    "date": "08 Dec 2026",
-                                    "duration": "14m",
-                                    "youtubeVideoId": "n7XoPtnU3Jk",
-                                    "youtubeUrl": "https://www.youtube.com/watch?v=n7XoPtnU3Jk",
-                                    "localVideoUri": null,
-                                    "pdfUrl": null,
-                                    "thumbnailUrl": "https://i.ytimg.com/vi/n7XoPtnU3Jk/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBw_CsCRjcdqQAPwlv50mHnsrKBLA",
-                                    "description": "",
-                                    "scheduledDate": "",
-                                    "scheduledTime": "",
-                                    "chapters": [],
-                                    "mcqs": []
-                                },
-                                {
-                                    "id": "lec-HmCEB2AeNl4",
-                                    "type": "Lecture",
-                                    "title": "Godot 4 Tutorial in Hindi #11: Snake Game Part 1 — Grid, Vector2i, Movement",
-                                    "date": "08 Dec 2026",
-                                    "duration": "13m",
-                                    "youtubeVideoId": "HmCEB2AeNl4",
-                                    "youtubeUrl": "https://www.youtube.com/watch?v=HmCEB2AeNl4",
-                                    "localVideoUri": null,
-                                    "pdfUrl": null,
-                                    "thumbnailUrl": "https://i.ytimg.com/vi/HmCEB2AeNl4/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC1JMoMYy-d7ZLJi09lZovhRV0b6w",
-                                    "description": "",
-                                    "scheduledDate": "",
-                                    "scheduledTime": "",
-                                    "chapters": [],
-                                    "mcqs": []
-                                },
-                                {
-                                    "id": "lec-dAhN4oZTYu4",
-                                    "type": "Lecture",
-                                    "title": "Godot 4 Tutorial in Hindi #12: Snake Game Part 2 — Food, Snake Body, Score",
-                                    "date": "08 Dec 2026",
-                                    "duration": "13m",
-                                    "youtubeVideoId": "dAhN4oZTYu4",
-                                    "youtubeUrl": "https://www.youtube.com/watch?v=dAhN4oZTYu4",
-                                    "localVideoUri": null,
-                                    "pdfUrl": null,
-                                    "thumbnailUrl": "https://i.ytimg.com/vi/dAhN4oZTYu4/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLClrxr4vk6Z40-kKrQNTsqiE9U0XA",
-                                    "description": "",
-                                    "scheduledDate": "",
-                                    "scheduledTime": "",
-                                    "chapters": [],
-                                    "mcqs": []
-                                },
-                                {
-                                    "id": "lec-HT_jgKQnC7s",
-                                    "type": "Lecture",
-                                    "title": "Godot 4 Tutorial in Hindi #13: Space Shooter Part 1 — Ship, Bullets, Fire Rate",
-                                    "date": "08 Dec 2026",
-                                    "duration": "13m",
-                                    "youtubeVideoId": "HT_jgKQnC7s",
-                                    "youtubeUrl": "https://www.youtube.com/watch?v=HT_jgKQnC7s",
-                                    "localVideoUri": null,
-                                    "pdfUrl": null,
-                                    "thumbnailUrl": "https://i.ytimg.com/vi/HT_jgKQnC7s/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBmikEe032ul5uuP9DKlljLojkAEA",
-                                    "description": "",
-                                    "scheduledDate": "",
-                                    "scheduledTime": "",
-                                    "chapters": [],
-                                    "mcqs": []
-                                },
-                                {
-                                    "id": "lec-e446Cj56FE4",
-                                    "type": "Lecture",
-                                    "title": "Godot 4 Tutorial in Hindi #14: Space Shooter Part 2 — Enemies, Waves, Explosions",
-                                    "date": "08 Dec 2026",
-                                    "duration": "12m",
-                                    "youtubeVideoId": "e446Cj56FE4",
-                                    "youtubeUrl": "https://www.youtube.com/watch?v=e446Cj56FE4",
-                                    "localVideoUri": null,
-                                    "pdfUrl": null,
-                                    "thumbnailUrl": "https://i.ytimg.com/vi/e446Cj56FE4/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLByHjokq-rZp2B9vXiYze4DfnkJIQ",
-                                    "description": "",
-                                    "scheduledDate": "",
-                                    "scheduledTime": "",
-                                    "chapters": [],
-                                    "mcqs": []
-                                },
-                                {
-                                    "id": "lec-tjjlOWemH-Q",
-                                    "type": "Lecture",
-                                    "title": "Godot 4 Tutorial in Hindi #15: Space Shooter Part 3 — Score, Lives, Game Over, Sound",
-                                    "date": "08 Dec 2026",
-                                    "duration": "14m",
-                                    "youtubeVideoId": "tjjlOWemH-Q",
-                                    "youtubeUrl": "https://www.youtube.com/watch?v=tjjlOWemH-Q",
-                                    "localVideoUri": null,
-                                    "pdfUrl": null,
-                                    "thumbnailUrl": "https://i.ytimg.com/vi/tjjlOWemH-Q/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDOkmha8Ezj0GvsPSzt0henpRR05A",
-                                    "description": "",
-                                    "scheduledDate": "",
-                                    "scheduledTime": "",
-                                    "chapters": [],
-                                    "mcqs": []
-                                },
-                                {
-                                    "id": "lec-jJqkEWpGS7k",
-                                    "type": "Lecture",
-                                    "title": "Godot 4 Tutorial in Hindi #16: 2D Platformer Part 1 — Run, Jump, Gravity",
-                                    "date": "08 Dec 2026",
-                                    "duration": "13m",
-                                    "youtubeVideoId": "jJqkEWpGS7k",
-                                    "youtubeUrl": "https://www.youtube.com/watch?v=jJqkEWpGS7k",
-                                    "localVideoUri": null,
-                                    "pdfUrl": null,
-                                    "thumbnailUrl": "https://i.ytimg.com/vi/jJqkEWpGS7k/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC2bEs3jaPsJTwzah49KCk64oVh0w",
-                                    "description": "",
-                                    "scheduledDate": "",
-                                    "scheduledTime": "",
-                                    "chapters": [],
-                                    "mcqs": []
-                                },
-                                {
-                                    "id": "lec-x_-b12OReQY",
-                                    "type": "Lecture",
-                                    "title": "Godot 4 Tutorial in Hindi #17: 2D Platformer Part 2 — TileMap Level + Collision",
-                                    "date": "08 Dec 2026",
-                                    "duration": "11m",
-                                    "youtubeVideoId": "x_-b12OReQY",
-                                    "youtubeUrl": "https://www.youtube.com/watch?v=x_-b12OReQY",
-                                    "localVideoUri": null,
-                                    "pdfUrl": null,
-                                    "thumbnailUrl": "https://i.ytimg.com/vi/x_-b12OReQY/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAJ340u-P_hKU9Bdzemfi-HZ-3HGA",
-                                    "description": "",
-                                    "scheduledDate": "",
-                                    "scheduledTime": "",
-                                    "chapters": [],
-                                    "mcqs": []
-                                },
-                                {
-                                    "id": "lec-Eg5HNq3FBok",
-                                    "type": "Lecture",
-                                    "title": "Godot 4 Tutorial in Hindi #18: 2D Platformer Part 3 — Camera2D + Animation",
-                                    "date": "08 Dec 2026",
-                                    "duration": "12m",
-                                    "youtubeVideoId": "Eg5HNq3FBok",
-                                    "youtubeUrl": "https://www.youtube.com/watch?v=Eg5HNq3FBok",
-                                    "localVideoUri": null,
-                                    "pdfUrl": null,
-                                    "thumbnailUrl": "https://i.ytimg.com/vi/Eg5HNq3FBok/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBbCb9Wp9McmPjWRDUpK13U7a8exg",
-                                    "description": "",
-                                    "scheduledDate": "",
-                                    "scheduledTime": "",
-                                    "chapters": [],
-                                    "mcqs": []
-                                },
-                                {
-                                    "id": "lec-3d1-J9w-Ol4",
-                                    "type": "Lecture",
-                                    "title": "Godot 4 Tutorial in Hindi #19: 2D Platformer Part 4 — Coins, Signals, Autoload, Score",
-                                    "date": "08 Dec 2026",
-                                    "duration": "12m",
-                                    "youtubeVideoId": "3d1-J9w-Ol4",
-                                    "youtubeUrl": "https://www.youtube.com/watch?v=3d1-J9w-Ol4",
-                                    "localVideoUri": null,
-                                    "pdfUrl": null,
-                                    "thumbnailUrl": "https://i.ytimg.com/vi/3d1-J9w-Ol4/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCXza7oVr0wd1KO91h_2fe_Kpvmhg",
-                                    "description": "",
-                                    "scheduledDate": "",
-                                    "scheduledTime": "",
-                                    "chapters": [],
-                                    "mcqs": []
-                                },
-                                {
-                                    "id": "lec-hAfcPIFfOZI",
-                                    "type": "Lecture",
-                                    "title": "Godot 4 Tutorial in Hindi #20: 2D Platformer Part 5 — Enemies, Stomp, Damage, Respawn",
-                                    "date": "08 Dec 2026",
-                                    "duration": "12m",
-                                    "youtubeVideoId": "hAfcPIFfOZI",
-                                    "youtubeUrl": "https://www.youtube.com/watch?v=hAfcPIFfOZI",
-                                    "localVideoUri": null,
-                                    "pdfUrl": null,
-                                    "thumbnailUrl": "https://i.ytimg.com/vi/hAfcPIFfOZI/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDUs464SPo7vkjzouNHwpDnEK55og",
-                                    "description": "",
-                                    "scheduledDate": "",
-                                    "scheduledTime": "",
-                                    "chapters": [],
-                                    "mcqs": []
-                                },
-                                {
-                                    "id": "lec-Avm_W00P-tk",
-                                    "type": "Lecture",
-                                    "title": "Godot 4 Tutorial in Hindi #21: 2D Platformer Part 6 — Multiple Levels + Checkpoints",
-                                    "date": "08 Dec 2026",
-                                    "duration": "12m",
-                                    "youtubeVideoId": "Avm_W00P-tk",
-                                    "youtubeUrl": "https://www.youtube.com/watch?v=Avm_W00P-tk",
-                                    "localVideoUri": null,
-                                    "pdfUrl": null,
-                                    "thumbnailUrl": "https://i.ytimg.com/vi/Avm_W00P-tk/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAVoB0Xq0v3iVr0BuX4hBTz_5whAg",
-                                    "description": "",
-                                    "scheduledDate": "",
-                                    "scheduledTime": "",
-                                    "chapters": [],
-                                    "mcqs": []
-                                },
-                                {
-                                    "id": "lec-YurNbMPwPz0",
-                                    "type": "Lecture",
-                                    "title": "Godot 4 Tutorial in Hindi #22: 2D Platformer Part 7 — Main Menu, Pause + Sound",
-                                    "date": "08 Dec 2026",
-                                    "duration": "12m",
-                                    "youtubeVideoId": "YurNbMPwPz0",
-                                    "youtubeUrl": "https://www.youtube.com/watch?v=YurNbMPwPz0",
-                                    "localVideoUri": null,
-                                    "pdfUrl": null,
-                                    "thumbnailUrl": "https://i.ytimg.com/vi/YurNbMPwPz0/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC67cb7L4Y49KOUWASilFUQGm5Z9g",
-                                    "description": "",
-                                    "scheduledDate": "",
-                                    "scheduledTime": "",
-                                    "chapters": [],
-                                    "mcqs": []
-                                },
-                                {
-                                    "id": "lec-IOrj2h2RsJg",
-                                    "type": "Lecture",
-                                    "title": "Godot 4 Tutorial in Hindi #23: Save & Load High Score — FileAccess + JSON",
-                                    "date": "08 Dec 2026",
-                                    "duration": "11m",
-                                    "youtubeVideoId": "IOrj2h2RsJg",
-                                    "youtubeUrl": "https://www.youtube.com/watch?v=IOrj2h2RsJg",
-                                    "localVideoUri": null,
-                                    "pdfUrl": null,
-                                    "thumbnailUrl": "https://i.ytimg.com/vi/IOrj2h2RsJg/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAc-_3TaqNsoBc3TaXEx98QP3g2gw",
-                                    "description": "",
-                                    "scheduledDate": "",
-                                    "scheduledTime": "",
-                                    "chapters": [],
-                                    "mcqs": []
-                                },
-                                {
-                                    "id": "lec-Du2OhyuzbCA",
-                                    "type": "Lecture",
-                                    "title": "Godot 4 Tutorial in Hindi #24: Export Game for Web — itch.io + GitHub Pages",
-                                    "date": "08 Dec 2026",
-                                    "duration": "9m",
-                                    "youtubeVideoId": "Du2OhyuzbCA",
-                                    "youtubeUrl": "https://www.youtube.com/watch?v=Du2OhyuzbCA",
-                                    "localVideoUri": null,
-                                    "pdfUrl": null,
-                                    "thumbnailUrl": "https://i.ytimg.com/vi/Du2OhyuzbCA/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC1KWYfnnfm3CE-ez03jAlLVhySkQ",
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/EkRJnr1e4tk/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCT-yctLPi22jdYVvS_X4Zwyjtxag",
                                     "description": "",
                                     "scheduledDate": "",
                                     "scheduledTime": "",
                                     "chapters": [],
                                     "mcqs": []
                                 }
-                            ]
+                            ],
+                            "subChapters": []
+                        },
+                        {
+                            "id": "ch-ch-08-0a0f",
+                            "number": "CH - 08",
+                            "title": "Heartbleed",
+                            "items": [
+                                {
+                                    "id": "lec-dFH7wNyPRjM",
+                                    "type": "Lecture",
+                                    "title": "Day-6 Finding Secrets Using Shodan in Live Recon  - Bug Bounty Free Course [ Hindi ]",
+                                    "date": "08 Dec 2026",
+                                    "duration": "1h 42m",
+                                    "youtubeVideoId": "dFH7wNyPRjM",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=dFH7wNyPRjM",
+                                    "localVideoUri": null,
+                                    "pdfUrl": null,
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/dFH7wNyPRjM/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA38pG5zOi-ucJEQeA6QZzOLU0IIw",
+                                    "description": "",
+                                    "scheduledDate": "",
+                                    "scheduledTime": "",
+                                    "chapters": [],
+                                    "mcqs": []
+                                }
+                            ],
+                            "subChapters": []
+                        },
+                        {
+                            "id": "ch-ch-09-9362",
+                            "number": "CH - 09",
+                            "title": "Subdomain Finding Live Recon",
+                            "items": [
+                                {
+                                    "id": "lec-PWIJJg2qZRk",
+                                    "type": "Lecture",
+                                    "title": "Day-7 Subdomain Finding Live Recon  - Bug Bounty Free Course [ Hindi ]",
+                                    "date": "08 Dec 2026",
+                                    "duration": "2h 15m",
+                                    "youtubeVideoId": "PWIJJg2qZRk",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=PWIJJg2qZRk",
+                                    "localVideoUri": null,
+                                    "pdfUrl": null,
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/PWIJJg2qZRk/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLACHp_6OjH9nnLHolEESb5_27nvBw",
+                                    "description": "",
+                                    "scheduledDate": "",
+                                    "scheduledTime": "",
+                                    "chapters": [],
+                                    "mcqs": []
+                                }
+                            ],
+                            "subChapters": []
+                        },
+                        {
+                            "id": "ch-ch-10-2034",
+                            "number": "CH - 10",
+                            "title": "Directory Bruteforce, Screenshot, More",
+                            "items": [
+                                {
+                                    "id": "lec-Nqa3Zv_F9xA",
+                                    "type": "Lecture",
+                                    "title": "Day-8 Directory Bruteforce, Screenshot, More Subdomains Live Recon - Bug Bounty Free Course [Hindi]",
+                                    "date": "08 Dec 2026",
+                                    "duration": "2h 1m",
+                                    "youtubeVideoId": "Nqa3Zv_F9xA",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=Nqa3Zv_F9xA",
+                                    "localVideoUri": null,
+                                    "pdfUrl": null,
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/Nqa3Zv_F9xA/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD7FUZRZaQxJSu-rF_Qbzxd5tvlYA",
+                                    "description": "",
+                                    "scheduledDate": "",
+                                    "scheduledTime": "",
+                                    "chapters": [],
+                                    "mcqs": []
+                                }
+                            ],
+                            "subChapters": []
+                        },
+                        {
+                            "id": "ch-ch-11-9ca6",
+                            "number": "CH - 11",
+                            "title": "Setup AWS Cloud To",
+                            "items": [
+                                {
+                                    "id": "lec-1D-nupn-EXY",
+                                    "type": "Lecture",
+                                    "title": "Day-9 Setup AWS Cloud To Speed Up Your Bug Bounty Live Recon - Bug Bounty Free Course [Hindi]",
+                                    "date": "08 Dec 2026",
+                                    "duration": "2h 22m",
+                                    "youtubeVideoId": "1D-nupn-EXY",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=1D-nupn-EXY",
+                                    "localVideoUri": null,
+                                    "pdfUrl": null,
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/1D-nupn-EXY/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDv1pSVO11fLybrKV3obybea1wwQQ",
+                                    "description": "",
+                                    "scheduledDate": "",
+                                    "scheduledTime": "",
+                                    "chapters": [],
+                                    "mcqs": []
+                                }
+                            ],
+                            "subChapters": []
+                        },
+                        {
+                            "id": "ch-ch-12-e51e",
+                            "number": "CH - 12",
+                            "title": "Subdomain Takeover Live Recon",
+                            "items": [
+                                {
+                                    "id": "lec-E5djR98tXwE",
+                                    "type": "Lecture",
+                                    "title": "Day-10 Subdomain Takeover Live Recon - Bug Bounty Free Course [Hindi]",
+                                    "date": "08 Dec 2026",
+                                    "duration": "1h 49m",
+                                    "youtubeVideoId": "E5djR98tXwE",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=E5djR98tXwE",
+                                    "localVideoUri": null,
+                                    "pdfUrl": null,
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/E5djR98tXwE/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA-4e3tszz1wlMs-7jKCX9kRpw-Jw",
+                                    "description": "",
+                                    "scheduledDate": "",
+                                    "scheduledTime": "",
+                                    "chapters": [],
+                                    "mcqs": []
+                                }
+                            ],
+                            "subChapters": []
+                        },
+                        {
+                            "id": "ch-ch-13-5917",
+                            "number": "CH - 13",
+                            "title": "Cheaper VPS",
+                            "items": [
+                                {
+                                    "id": "lec-evcLgROR6uI",
+                                    "type": "Lecture",
+                                    "title": "Day-11 Cheaper VPS/Cloud, How To Setup Digital Ocean - Bug Bounty Free Course [Hindi]",
+                                    "date": "08 Dec 2026",
+                                    "duration": "1h 57m",
+                                    "youtubeVideoId": "evcLgROR6uI",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=evcLgROR6uI",
+                                    "localVideoUri": null,
+                                    "pdfUrl": null,
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/evcLgROR6uI/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLByxPvr0p7fWyXS2ROgWXXEnqdKDw",
+                                    "description": "",
+                                    "scheduledDate": "",
+                                    "scheduledTime": "",
+                                    "chapters": [],
+                                    "mcqs": []
+                                }
+                            ],
+                            "subChapters": []
+                        },
+                        {
+                            "id": "ch-ch-14-8c7c",
+                            "number": "CH - 14",
+                            "title": "White House Market",
+                            "items": [
+                                {
+                                    "id": "lec-OwOBvFnNmrs",
+                                    "type": "Lecture",
+                                    "title": "Day-12 - Sensitive Data From Java Script Files, Live Recon - Bug Bounty Free Course [Hindi]",
+                                    "date": "08 Dec 2026",
+                                    "duration": "2h 39m",
+                                    "youtubeVideoId": "OwOBvFnNmrs",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=OwOBvFnNmrs",
+                                    "localVideoUri": null,
+                                    "pdfUrl": null,
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/OwOBvFnNmrs/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAHkrkXAwF5uPP8JV0k_Au1LywIBQ",
+                                    "description": "",
+                                    "scheduledDate": "",
+                                    "scheduledTime": "",
+                                    "chapters": [],
+                                    "mcqs": []
+                                }
+                            ],
+                            "subChapters": []
+                        },
+                        {
+                            "id": "ch-ch-15-96a4",
+                            "number": "CH - 15",
+                            "title": "Cyberwarfare and Iran",
+                            "items": [
+                                {
+                                    "id": "lec-AScuMC_5D4Y",
+                                    "type": "Lecture",
+                                    "title": "Day-13 - GitHub Recon & Sensitive Data Exposure Live Recon - Bug Bounty Free Course [Hindi]",
+                                    "date": "08 Dec 2026",
+                                    "duration": "2h 12m",
+                                    "youtubeVideoId": "AScuMC_5D4Y",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=AScuMC_5D4Y",
+                                    "localVideoUri": null,
+                                    "pdfUrl": null,
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/AScuMC_5D4Y/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBHmb6S06jVgmsyvLhXpqn-Uxozig",
+                                    "description": "",
+                                    "scheduledDate": "",
+                                    "scheduledTime": "",
+                                    "chapters": [],
+                                    "mcqs": []
+                                }
+                            ],
+                            "subChapters": []
+                        },
+                        {
+                            "id": "ch-ch-16-0e47",
+                            "number": "CH - 16",
+                            "title": "Finding Misconfigured AWS s3",
+                            "items": [
+                                {
+                                    "id": "lec-IKsf2mgPR5Y",
+                                    "type": "Lecture",
+                                    "title": "Day-14 - Finding Misconfigured AWS s3 Bucket Live Recon - Bug Bounty Free Course [Hindi]",
+                                    "date": "08 Dec 2026",
+                                    "duration": "2h 15m",
+                                    "youtubeVideoId": "IKsf2mgPR5Y",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=IKsf2mgPR5Y",
+                                    "localVideoUri": null,
+                                    "pdfUrl": null,
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/IKsf2mgPR5Y/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCaFZfnEKhD61X2Ij5yFnxS6O1pdg",
+                                    "description": "",
+                                    "scheduledDate": "",
+                                    "scheduledTime": "",
+                                    "chapters": [],
+                                    "mcqs": []
+                                }
+                            ],
+                            "subChapters": []
+                        },
+                        {
+                            "id": "ch-ch-17-2a62",
+                            "number": "CH - 17",
+                            "title": "ImmuniWeb",
+                            "items": [
+                                {
+                                    "id": "lec-VbPL0inf80U",
+                                    "type": "Lecture",
+                                    "title": "Day-15 - Scanning Targets For Open Ports & Services Live Recon - Bug Bounty Free Course [Hindi]",
+                                    "date": "08 Dec 2026",
+                                    "duration": "2h 4m",
+                                    "youtubeVideoId": "VbPL0inf80U",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=VbPL0inf80U",
+                                    "localVideoUri": null,
+                                    "pdfUrl": null,
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/VbPL0inf80U/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBUdkc_PMo63zDsJ9cc4dSbmU60yA",
+                                    "description": "",
+                                    "scheduledDate": "",
+                                    "scheduledTime": "",
+                                    "chapters": [],
+                                    "mcqs": []
+                                }
+                            ],
+                            "subChapters": []
+                        },
+                        {
+                            "id": "ch-ch-18-7b78",
+                            "number": "CH - 18",
+                            "title": "Heartbleed",
+                            "items": [
+                                {
+                                    "id": "lec-SxO4ZACJb6s",
+                                    "type": "Lecture",
+                                    "title": "Day-16 - Nmap For Bug Bounty Part 1 - Bug Bounty Free Course [Hindi]",
+                                    "date": "08 Dec 2026",
+                                    "duration": "2h 19m",
+                                    "youtubeVideoId": "SxO4ZACJb6s",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=SxO4ZACJb6s",
+                                    "localVideoUri": null,
+                                    "pdfUrl": null,
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/SxO4ZACJb6s/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB5OKuJ0yrdWqeeL256guLQ-06Gag",
+                                    "description": "",
+                                    "scheduledDate": "",
+                                    "scheduledTime": "",
+                                    "chapters": [],
+                                    "mcqs": []
+                                }
+                            ],
+                            "subChapters": []
+                        },
+                        {
+                            "id": "ch-ch-19-f858",
+                            "number": "CH - 19",
+                            "title": "Nmap Advanced For Bug",
+                            "items": [
+                                {
+                                    "id": "lec-yBZ3oP-qpbY",
+                                    "type": "Lecture",
+                                    "title": "Day-17 - Nmap Advanced For Bug Bounty Part 2 - Bug Bounty Free Course [Hindi]",
+                                    "date": "08 Dec 2026",
+                                    "duration": "1h 52m",
+                                    "youtubeVideoId": "yBZ3oP-qpbY",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=yBZ3oP-qpbY",
+                                    "localVideoUri": null,
+                                    "pdfUrl": null,
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/yBZ3oP-qpbY/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAl4eq2Hn8fB8dnaGNj3637VSDcag",
+                                    "description": "",
+                                    "scheduledDate": "",
+                                    "scheduledTime": "",
+                                    "chapters": [],
+                                    "mcqs": []
+                                }
+                            ],
+                            "subChapters": []
+                        },
+                        {
+                            "id": "ch-ch-20-c32a",
+                            "number": "CH - 20",
+                            "title": "Bug bounty program",
+                            "items": [
+                                {
+                                    "id": "lec-tZKF0LnPVsA",
+                                    "type": "Lecture",
+                                    "title": "Day-18 - XSS/Cross Site Scripting Vulnerability Part 1 - Bug Bounty Free Course [Hindi]",
+                                    "date": "08 Dec 2026",
+                                    "duration": "2h 26m",
+                                    "youtubeVideoId": "tZKF0LnPVsA",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=tZKF0LnPVsA",
+                                    "localVideoUri": null,
+                                    "pdfUrl": null,
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/tZKF0LnPVsA/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA3bNyBAgOpgngyDYe8esjjjkBihA",
+                                    "description": "",
+                                    "scheduledDate": "",
+                                    "scheduledTime": "",
+                                    "chapters": [],
+                                    "mcqs": []
+                                }
+                            ],
+                            "subChapters": []
+                        },
+                        {
+                            "id": "ch-ch-21-5ab3",
+                            "number": "CH - 21",
+                            "title": "Vulnerability (computer security)",
+                            "items": [
+                                {
+                                    "id": "lec-GQHJOe_NEtY",
+                                    "type": "Lecture",
+                                    "title": "Day-19 - Finding XSS Automated and Manual Way Part 2 - Bug Bounty Free Course [Hindi]",
+                                    "date": "08 Dec 2026",
+                                    "duration": "2h 4m",
+                                    "youtubeVideoId": "GQHJOe_NEtY",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=GQHJOe_NEtY",
+                                    "localVideoUri": null,
+                                    "pdfUrl": null,
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/GQHJOe_NEtY/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDPNJkwomwddkahFK_FUa_n3rjB4g",
+                                    "description": "",
+                                    "scheduledDate": "",
+                                    "scheduledTime": "",
+                                    "chapters": [],
+                                    "mcqs": []
+                                }
+                            ],
+                            "subChapters": []
+                        },
+                        {
+                            "id": "ch-ch-22-dcba",
+                            "number": "CH - 22",
+                            "title": "Content Security Policy CORS",
+                            "items": [
+                                {
+                                    "id": "lec-x-xwDES1MMA",
+                                    "type": "Lecture",
+                                    "title": "Content Security Policy & CORS Explained For Bug Bounty [ Hindi ]",
+                                    "date": "08 Dec 2026",
+                                    "duration": "28m",
+                                    "youtubeVideoId": "x-xwDES1MMA",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=x-xwDES1MMA",
+                                    "localVideoUri": null,
+                                    "pdfUrl": null,
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/x-xwDES1MMA/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDY-iml0iwHbXXEzc56ig6b3Y8uCw",
+                                    "description": "",
+                                    "scheduledDate": "",
+                                    "scheduledTime": "",
+                                    "chapters": [],
+                                    "mcqs": []
+                                }
+                            ],
+                            "subChapters": []
+                        },
+                        {
+                            "id": "ch-ch-23-2e1f",
+                            "number": "CH - 23",
+                            "title": "Blind XSS, XSS Chaining",
+                            "items": [
+                                {
+                                    "id": "lec-UyPPCQCGsk8",
+                                    "type": "Lecture",
+                                    "title": "Day-20 - Blind XSS, XSS Chaining & Reports Part 3 Live Bug Hunting - Bug Bounty Free Course [Hindi]",
+                                    "date": "08 Dec 2026",
+                                    "duration": "1h 51m",
+                                    "youtubeVideoId": "UyPPCQCGsk8",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=UyPPCQCGsk8",
+                                    "localVideoUri": null,
+                                    "pdfUrl": null,
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/UyPPCQCGsk8/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBboH3cUDdye2hgY9XVoVspnFafdw",
+                                    "description": "",
+                                    "scheduledDate": "",
+                                    "scheduledTime": "",
+                                    "chapters": [],
+                                    "mcqs": []
+                                }
+                            ],
+                            "subChapters": []
+                        },
+                        {
+                            "id": "ch-ch-24-2628",
+                            "number": "CH - 24",
+                            "title": "HTTP Headers For Finding",
+                            "items": [
+                                {
+                                    "id": "lec--3S79ZkjwnA",
+                                    "type": "Lecture",
+                                    "title": "Day-21 - HTTP Headers For Finding More Bugs - Bug Bounty Free Course [Hindi]",
+                                    "date": "08 Dec 2026",
+                                    "duration": "1h 45m",
+                                    "youtubeVideoId": "-3S79ZkjwnA",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=-3S79ZkjwnA",
+                                    "localVideoUri": null,
+                                    "pdfUrl": null,
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/-3S79ZkjwnA/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC8eO7jmR8-GBh1Zykf8ETYsRvD5g",
+                                    "description": "",
+                                    "scheduledDate": "",
+                                    "scheduledTime": "",
+                                    "chapters": [],
+                                    "mcqs": []
+                                }
+                            ],
+                            "subChapters": []
+                        },
+                        {
+                            "id": "ch-ch-25-dbbb",
+                            "number": "CH - 25",
+                            "title": "IDOR Vulnerability, Find Your",
+                            "items": [
+                                {
+                                    "id": "lec-y9oN_4DayJU",
+                                    "type": "Lecture",
+                                    "title": "Day-22 - IDOR Vulnerability, Find Your First Valid Bug - Bug Bounty Free Course [Hindi]",
+                                    "date": "08 Dec 2026",
+                                    "duration": "2h 17m",
+                                    "youtubeVideoId": "y9oN_4DayJU",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=y9oN_4DayJU",
+                                    "localVideoUri": null,
+                                    "pdfUrl": null,
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/y9oN_4DayJU/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD5CpIUxgHD0x0KNCATsLZ2SCLJkA",
+                                    "description": "",
+                                    "scheduledDate": "",
+                                    "scheduledTime": "",
+                                    "chapters": [],
+                                    "mcqs": []
+                                }
+                            ],
+                            "subChapters": []
+                        },
+                        {
+                            "id": "ch-ch-26-37e6",
+                            "number": "CH - 26",
+                            "title": "Bug Bounty Live Doubt",
+                            "items": [
+                                {
+                                    "id": "lec-_F6c9CF247I",
+                                    "type": "Lecture",
+                                    "title": "#1 Bug Bounty Live Doubt Session - Bug Bounty Free Course [Hindi]",
+                                    "date": "08 Dec 2026",
+                                    "duration": "1h 4m",
+                                    "youtubeVideoId": "_F6c9CF247I",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=_F6c9CF247I",
+                                    "localVideoUri": null,
+                                    "pdfUrl": null,
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/_F6c9CF247I/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBudfm2PUwHD3-dvTj9xi0mjIyTNg",
+                                    "description": "",
+                                    "scheduledDate": "",
+                                    "scheduledTime": "",
+                                    "chapters": [],
+                                    "mcqs": []
+                                }
+                            ],
+                            "subChapters": []
+                        },
+                        {
+                            "id": "ch-ch-27-1f30",
+                            "number": "CH - 27",
+                            "title": "Finding CSRF For Bounty",
+                            "items": [
+                                {
+                                    "id": "lec-MhGcd25ElyM",
+                                    "type": "Lecture",
+                                    "title": "Day-23 Finding CSRF For Bounty - Bug Bounty Free Course [Hindi]",
+                                    "date": "08 Dec 2026",
+                                    "duration": "1h 27m",
+                                    "youtubeVideoId": "MhGcd25ElyM",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=MhGcd25ElyM",
+                                    "localVideoUri": null,
+                                    "pdfUrl": null,
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/MhGcd25ElyM/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCLFKGAHOjilnkkD-dnfhubOXTxIg",
+                                    "description": "",
+                                    "scheduledDate": "",
+                                    "scheduledTime": "",
+                                    "chapters": [],
+                                    "mcqs": []
+                                }
+                            ],
+                            "subChapters": []
+                        },
+                        {
+                            "id": "ch-ch-28-6e14",
+                            "number": "CH - 28",
+                            "title": "Price Manipulation Business Logic",
+                            "items": [
+                                {
+                                    "id": "lec-NnNNM0ylSLA",
+                                    "type": "Lecture",
+                                    "title": "Day-24 Price Manipulation Business Logic Vulnerability - Bug Bounty Free Course [Hindi]",
+                                    "date": "08 Dec 2026",
+                                    "duration": "1h 49m",
+                                    "youtubeVideoId": "NnNNM0ylSLA",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=NnNNM0ylSLA",
+                                    "localVideoUri": null,
+                                    "pdfUrl": null,
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/NnNNM0ylSLA/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCo3mztupD3vAOiQkBG_a_b1ZUCuA",
+                                    "description": "",
+                                    "scheduledDate": "",
+                                    "scheduledTime": "",
+                                    "chapters": [],
+                                    "mcqs": []
+                                }
+                            ],
+                            "subChapters": []
+                        },
+                        {
+                            "id": "ch-ch-29-08da",
+                            "number": "CH - 29",
+                            "title": "Let's Find Low Hanging",
+                            "items": [
+                                {
+                                    "id": "lec-8Z-EB5jzFG8",
+                                    "type": "Lecture",
+                                    "title": "Day-25 Let's Find Low Hanging Fruits Vulnerabilities - Bug Bounty Free Course [Hindi]",
+                                    "date": "08 Dec 2026",
+                                    "duration": "2h 2m",
+                                    "youtubeVideoId": "8Z-EB5jzFG8",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=8Z-EB5jzFG8",
+                                    "localVideoUri": null,
+                                    "pdfUrl": null,
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/8Z-EB5jzFG8/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCHY2rYHfDzFPA9YYS57UPFelZrjg",
+                                    "description": "",
+                                    "scheduledDate": "",
+                                    "scheduledTime": "",
+                                    "chapters": [],
+                                    "mcqs": []
+                                }
+                            ],
+                            "subChapters": []
+                        },
+                        {
+                            "id": "ch-ch-30-3edc",
+                            "number": "CH - 30",
+                            "title": "Host Header Injection",
+                            "items": [
+                                {
+                                    "id": "lec-xnkYheYXvpg",
+                                    "type": "Lecture",
+                                    "title": "Day-26 Host Header Injection - Bug Bounty Free Course [Hindi]",
+                                    "date": "08 Dec 2026",
+                                    "duration": "1h 12m",
+                                    "youtubeVideoId": "xnkYheYXvpg",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=xnkYheYXvpg",
+                                    "localVideoUri": null,
+                                    "pdfUrl": null,
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/xnkYheYXvpg/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBfYJPPmiGW8cLXN9x7UB0xj8eG9Q",
+                                    "description": "",
+                                    "scheduledDate": "",
+                                    "scheduledTime": "",
+                                    "chapters": [],
+                                    "mcqs": []
+                                }
+                            ],
+                            "subChapters": []
+                        },
+                        {
+                            "id": "ch-ch-31-b046",
+                            "number": "CH - 31",
+                            "title": "More Host Header Injections",
+                            "items": [
+                                {
+                                    "id": "lec-87ccEhpsFjM",
+                                    "type": "Lecture",
+                                    "title": "Day-27 More Host Header Injections Part 2 - Bug Bounty Free Course [Hindi]",
+                                    "date": "08 Dec 2026",
+                                    "duration": "1h 58m",
+                                    "youtubeVideoId": "87ccEhpsFjM",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=87ccEhpsFjM",
+                                    "localVideoUri": null,
+                                    "pdfUrl": null,
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/87ccEhpsFjM/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDxQKlmeeoXxyhKZOHQO3qLndT8Jw",
+                                    "description": "",
+                                    "scheduledDate": "",
+                                    "scheduledTime": "",
+                                    "chapters": [],
+                                    "mcqs": []
+                                }
+                            ],
+                            "subChapters": []
+                        },
+                        {
+                            "id": "ch-ch-32-02e9",
+                            "number": "CH - 32",
+                            "title": "Finding HTML Injection",
+                            "items": [
+                                {
+                                    "id": "lec-XdmbqYiTHPU",
+                                    "type": "Lecture",
+                                    "title": "Day-28 Finding HTML Injection - Bug Bounty Free Course [Hindi]",
+                                    "date": "08 Dec 2026",
+                                    "duration": "1h 42m",
+                                    "youtubeVideoId": "XdmbqYiTHPU",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=XdmbqYiTHPU",
+                                    "localVideoUri": null,
+                                    "pdfUrl": null,
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/XdmbqYiTHPU/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCnzLQIsw5y6N7irzTZSwb6l6I02g",
+                                    "description": "",
+                                    "scheduledDate": "",
+                                    "scheduledTime": "",
+                                    "chapters": [],
+                                    "mcqs": []
+                                }
+                            ],
+                            "subChapters": []
+                        },
+                        {
+                            "id": "ch-ch-33-8f40",
+                            "number": "CH - 33",
+                            "title": "Local File Inclusion, LFI",
+                            "items": [
+                                {
+                                    "id": "lec-R_Fr-9c49R8",
+                                    "type": "Lecture",
+                                    "title": "Day-29 Local File Inclusion, LFI Vulnerability - Bug Bounty Free Course [Hindi]",
+                                    "date": "08 Dec 2026",
+                                    "duration": "1h 36m",
+                                    "youtubeVideoId": "R_Fr-9c49R8",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=R_Fr-9c49R8",
+                                    "localVideoUri": null,
+                                    "pdfUrl": null,
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/R_Fr-9c49R8/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDM71qLT8bot8oGa4HpJ__ac4UTFQ",
+                                    "description": "",
+                                    "scheduledDate": "",
+                                    "scheduledTime": "",
+                                    "chapters": [],
+                                    "mcqs": []
+                                }
+                            ],
+                            "subChapters": []
+                        },
+                        {
+                            "id": "ch-ch-34-2c3a",
+                            "number": "CH - 34",
+                            "title": "Hunting On Robots.txt For",
+                            "items": [
+                                {
+                                    "id": "lec-j3IHA5vtuSU",
+                                    "type": "Lecture",
+                                    "title": "Day-30 Hunting On Robots.txt For Finding Bugs - Bug Bounty Free Course [Hindi]",
+                                    "date": "08 Dec 2026",
+                                    "duration": "1h 45m",
+                                    "youtubeVideoId": "j3IHA5vtuSU",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=j3IHA5vtuSU",
+                                    "localVideoUri": null,
+                                    "pdfUrl": null,
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/j3IHA5vtuSU/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAOYSIMpcpChu6Tdb4QAuAfSK4HQQ",
+                                    "description": "",
+                                    "scheduledDate": "",
+                                    "scheduledTime": "",
+                                    "chapters": [],
+                                    "mcqs": []
+                                }
+                            ],
+                            "subChapters": []
+                        },
+                        {
+                            "id": "ch-ch-35-ce37",
+                            "number": "CH - 35",
+                            "title": "SSRF Server Side Request",
+                            "items": [
+                                {
+                                    "id": "lec-1pyoYa79ejs",
+                                    "type": "Lecture",
+                                    "title": "Day-31 SSRF Server Side Request Forgery Vulnerability - Bug Bounty Free Course [Hindi]",
+                                    "date": "08 Dec 2026",
+                                    "duration": "1h 50m",
+                                    "youtubeVideoId": "1pyoYa79ejs",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=1pyoYa79ejs",
+                                    "localVideoUri": null,
+                                    "pdfUrl": null,
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/1pyoYa79ejs/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAUr4lsVwLMAiNl6NuRGTVT3mZR_A",
+                                    "description": "",
+                                    "scheduledDate": "",
+                                    "scheduledTime": "",
+                                    "chapters": [],
+                                    "mcqs": []
+                                }
+                            ],
+                            "subChapters": []
+                        },
+                        {
+                            "id": "ch-ch-36-4441",
+                            "number": "CH - 36",
+                            "title": "What is DOM in",
+                            "items": [
+                                {
+                                    "id": "lec-jtsY5VfVzuY",
+                                    "type": "Lecture",
+                                    "title": "What is DOM in DOM XSS - Explained [ Hindi ]",
+                                    "date": "08 Dec 2026",
+                                    "duration": "18m",
+                                    "youtubeVideoId": "jtsY5VfVzuY",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=jtsY5VfVzuY",
+                                    "localVideoUri": null,
+                                    "pdfUrl": null,
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/jtsY5VfVzuY/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBEVTNySh7-Ozko80kh7egJZFVr3g",
+                                    "description": "",
+                                    "scheduledDate": "",
+                                    "scheduledTime": "",
+                                    "chapters": [],
+                                    "mcqs": []
+                                }
+                            ],
+                            "subChapters": []
+                        },
+                        {
+                            "id": "ch-ch-37-2ee3",
+                            "number": "CH - 37",
+                            "title": "Command Injection Vulnerability",
+                            "items": [
+                                {
+                                    "id": "lec-ZhYsfqQdSmU",
+                                    "type": "Lecture",
+                                    "title": "Day-32 Command Injection Vulnerability - Bug Bounty Free Course [Hindi]",
+                                    "date": "08 Dec 2026",
+                                    "duration": "2h 9m",
+                                    "youtubeVideoId": "ZhYsfqQdSmU",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=ZhYsfqQdSmU",
+                                    "localVideoUri": null,
+                                    "pdfUrl": null,
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/ZhYsfqQdSmU/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD96VEOpkyfnseTBXeg_QcnlEVMuA",
+                                    "description": "",
+                                    "scheduledDate": "",
+                                    "scheduledTime": "",
+                                    "chapters": [],
+                                    "mcqs": []
+                                }
+                            ],
+                            "subChapters": []
+                        },
+                        {
+                            "id": "ch-ch-38-5bb6",
+                            "number": "CH - 38",
+                            "title": "Bug Bounty Live Doubt",
+                            "items": [
+                                {
+                                    "id": "lec-LPvgMyfpCGM",
+                                    "type": "Lecture",
+                                    "title": "#2 Bug Bounty Live Doubt Session - Bug Bounty Free Course [Hindi]",
+                                    "date": "08 Dec 2026",
+                                    "duration": "1h 27m",
+                                    "youtubeVideoId": "LPvgMyfpCGM",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=LPvgMyfpCGM",
+                                    "localVideoUri": null,
+                                    "pdfUrl": null,
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/LPvgMyfpCGM/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCDXCWu7xCg9rdY5WX3nsjqSTdWAA",
+                                    "description": "",
+                                    "scheduledDate": "",
+                                    "scheduledTime": "",
+                                    "chapters": [],
+                                    "mcqs": []
+                                }
+                            ],
+                            "subChapters": []
+                        },
+                        {
+                            "id": "ch-ch-39-7e9d",
+                            "number": "CH - 39",
+                            "title": "SQL Injection Vulnerability",
+                            "items": [
+                                {
+                                    "id": "lec-lwJbgGutvvg",
+                                    "type": "Lecture",
+                                    "title": "Day-33 SQL Injection Vulnerability Part 1 - Bug Bounty Free Course [Hindi]",
+                                    "date": "08 Dec 2026",
+                                    "duration": "2h 18m",
+                                    "youtubeVideoId": "lwJbgGutvvg",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=lwJbgGutvvg",
+                                    "localVideoUri": null,
+                                    "pdfUrl": null,
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/lwJbgGutvvg/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBdUSk9ONJ-kibeurl0j-CeWJJfdg",
+                                    "description": "",
+                                    "scheduledDate": "",
+                                    "scheduledTime": "",
+                                    "chapters": [],
+                                    "mcqs": []
+                                }
+                            ],
+                            "subChapters": []
+                        },
+                        {
+                            "id": "ch-ch-40-a7ad",
+                            "number": "CH - 40",
+                            "title": "SQL Injection Bug",
+                            "items": [
+                                {
+                                    "id": "lec-L0oHCRy5DQQ",
+                                    "type": "Lecture",
+                                    "title": "Day-34 SQL Injection Bug Part 2 - Bug Bounty Free Course [Hindi]",
+                                    "date": "08 Dec 2026",
+                                    "duration": "1h 30m",
+                                    "youtubeVideoId": "L0oHCRy5DQQ",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=L0oHCRy5DQQ",
+                                    "localVideoUri": null,
+                                    "pdfUrl": null,
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/L0oHCRy5DQQ/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAaZDaYLDxxjroKhGppzqyTdbaG9w",
+                                    "description": "",
+                                    "scheduledDate": "",
+                                    "scheduledTime": "",
+                                    "chapters": [],
+                                    "mcqs": []
+                                }
+                            ],
+                            "subChapters": []
+                        },
+                        {
+                            "id": "ch-ch-41-7b37",
+                            "number": "CH - 41",
+                            "title": "SQL Injection Bug Final",
+                            "items": [
+                                {
+                                    "id": "lec-0OKQDABQVQg",
+                                    "type": "Lecture",
+                                    "title": "Day-35 SQL Injection Bug Final Part 3 - Bug Bounty Free Course [Hindi]",
+                                    "date": "08 Dec 2026",
+                                    "duration": "2h 12m",
+                                    "youtubeVideoId": "0OKQDABQVQg",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=0OKQDABQVQg",
+                                    "localVideoUri": null,
+                                    "pdfUrl": null,
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/0OKQDABQVQg/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDqVfRSfw6ogUFogO0vHLeDy0JvEA",
+                                    "description": "",
+                                    "scheduledDate": "",
+                                    "scheduledTime": "",
+                                    "chapters": [],
+                                    "mcqs": []
+                                }
+                            ],
+                            "subChapters": []
+                        },
+                        {
+                            "id": "ch-ch-42-a4cf",
+                            "number": "CH - 42",
+                            "title": "File Upload Vulnerability",
+                            "items": [
+                                {
+                                    "id": "lec-YbwPVciydTw",
+                                    "type": "Lecture",
+                                    "title": "Day-36 File Upload Vulnerability - Bug Bounty Free Course [Hindi]",
+                                    "date": "08 Dec 2026",
+                                    "duration": "1h 54m",
+                                    "youtubeVideoId": "YbwPVciydTw",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=YbwPVciydTw",
+                                    "localVideoUri": null,
+                                    "pdfUrl": null,
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/YbwPVciydTw/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDTVVWYsc_VXcSOYOojiviTpQVXcg",
+                                    "description": "",
+                                    "scheduledDate": "",
+                                    "scheduledTime": "",
+                                    "chapters": [],
+                                    "mcqs": []
+                                }
+                            ],
+                            "subChapters": []
+                        },
+                        {
+                            "id": "ch-ch-43-0900",
+                            "number": "CH - 43",
+                            "title": "No Rate Limit",
+                            "items": [
+                                {
+                                    "id": "lec-umZUAE3QUv4",
+                                    "type": "Lecture",
+                                    "title": "Day-37 No Rate Limit - Bug Bounty Free Course [Hindi]",
+                                    "date": "08 Dec 2026",
+                                    "duration": "1h 40m",
+                                    "youtubeVideoId": "umZUAE3QUv4",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=umZUAE3QUv4",
+                                    "localVideoUri": null,
+                                    "pdfUrl": null,
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/umZUAE3QUv4/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDiFOuYIhz7sZiNMOQXvTBhpL6YUQ",
+                                    "description": "",
+                                    "scheduledDate": "",
+                                    "scheduledTime": "",
+                                    "chapters": [],
+                                    "mcqs": []
+                                }
+                            ],
+                            "subChapters": []
+                        },
+                        {
+                            "id": "ch-ch-44-71f2",
+                            "number": "CH - 44",
+                            "title": "No Rate Limit Bug",
+                            "items": [
+                                {
+                                    "id": "lec-neW0xoILQDw",
+                                    "type": "Lecture",
+                                    "title": "Day-38 No Rate Limit Bug (Bypass) Part 2 - Bug Bounty Free Course [Hindi]",
+                                    "date": "08 Dec 2026",
+                                    "duration": "1h 45m",
+                                    "youtubeVideoId": "neW0xoILQDw",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=neW0xoILQDw",
+                                    "localVideoUri": null,
+                                    "pdfUrl": null,
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/neW0xoILQDw/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAvD6KTvt6kiLO5psO_8EzycLzsRQ",
+                                    "description": "",
+                                    "scheduledDate": "",
+                                    "scheduledTime": "",
+                                    "chapters": [],
+                                    "mcqs": []
+                                }
+                            ],
+                            "subChapters": []
+                        },
+                        {
+                            "id": "ch-ch-45-ae49",
+                            "number": "CH - 45",
+                            "title": "WordPress Hunting",
+                            "items": [
+                                {
+                                    "id": "lec-NUXbO53W99c",
+                                    "type": "Lecture",
+                                    "title": "Day-39 WordPress Hunting  - Bug Bounty Free Course [Hindi]",
+                                    "date": "08 Dec 2026",
+                                    "duration": "1h 45m",
+                                    "youtubeVideoId": "NUXbO53W99c",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=NUXbO53W99c",
+                                    "localVideoUri": null,
+                                    "pdfUrl": null,
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/NUXbO53W99c/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCclqb5OjkGH5TcTd8qeTbKXsX6Dw",
+                                    "description": "",
+                                    "scheduledDate": "",
+                                    "scheduledTime": "",
+                                    "chapters": [],
+                                    "mcqs": []
+                                }
+                            ],
+                            "subChapters": []
+                        },
+                        {
+                            "id": "ch-ch-46-a973",
+                            "number": "CH - 46",
+                            "title": "Advanced WordPress Hunting XMLRPC",
+                            "items": [
+                                {
+                                    "id": "lec-Yc6r1f6nvjs",
+                                    "type": "Lecture",
+                                    "title": "Day-40 Advanced WordPress Hunting XMLRPC - Bug Bounty Free Course [Hindi]",
+                                    "date": "08 Dec 2026",
+                                    "duration": "2h 1m",
+                                    "youtubeVideoId": "Yc6r1f6nvjs",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=Yc6r1f6nvjs",
+                                    "localVideoUri": null,
+                                    "pdfUrl": null,
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/Yc6r1f6nvjs/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAmWCiQJR1aJI2Ei4bwKjzvpMHxBw",
+                                    "description": "",
+                                    "scheduledDate": "",
+                                    "scheduledTime": "",
+                                    "chapters": [],
+                                    "mcqs": []
+                                }
+                            ],
+                            "subChapters": []
+                        },
+                        {
+                            "id": "ch-ch-47-2e21",
+                            "number": "CH - 47",
+                            "title": "Writing Good Bug Bounty",
+                            "items": [
+                                {
+                                    "id": "lec-5gvYfJQx5fo",
+                                    "type": "Lecture",
+                                    "title": "Day-41 Writing A Good Bug Bounty Report That Get Accepted - Bug Bounty Free Course [Hindi]",
+                                    "date": "08 Dec 2026",
+                                    "duration": "1h 21m",
+                                    "youtubeVideoId": "5gvYfJQx5fo",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=5gvYfJQx5fo",
+                                    "localVideoUri": null,
+                                    "pdfUrl": null,
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/5gvYfJQx5fo/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAPp9_9vcyHzzsZY6sa34_ZCzbVmA",
+                                    "description": "",
+                                    "scheduledDate": "",
+                                    "scheduledTime": "",
+                                    "chapters": [],
+                                    "mcqs": []
+                                }
+                            ],
+                            "subChapters": []
+                        },
+                        {
+                            "id": "ch-ch-48-f613",
+                            "number": "CH - 48",
+                            "title": "Find Your First Valid",
+                            "items": [
+                                {
+                                    "id": "lec-JB2_B3RwG-I",
+                                    "type": "Lecture",
+                                    "title": "Day-42 Find Your First Valid Bug Easy Way - Bug Bounty Free Course [Hindi]",
+                                    "date": "08 Dec 2026",
+                                    "duration": "1h 20m",
+                                    "youtubeVideoId": "JB2_B3RwG-I",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=JB2_B3RwG-I",
+                                    "localVideoUri": null,
+                                    "pdfUrl": null,
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/JB2_B3RwG-I/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD-VH4_bzhRvTCxdqdRUfhT73t3aQ",
+                                    "description": "",
+                                    "scheduledDate": "",
+                                    "scheduledTime": "",
+                                    "chapters": [],
+                                    "mcqs": []
+                                }
+                            ],
+                            "subChapters": []
+                        },
+                        {
+                            "id": "ch-ch-49-bd6d",
+                            "number": "CH - 49",
+                            "title": "Exif Data Secrets Geolocation",
+                            "items": [
+                                {
+                                    "id": "lec-4zAYAusVTks",
+                                    "type": "Lecture",
+                                    "title": "Day-43 Exif Data Secrets & Geolocation - Bug Bounty Free Course [Hindi]",
+                                    "date": "08 Dec 2026",
+                                    "duration": "1h 22m",
+                                    "youtubeVideoId": "4zAYAusVTks",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=4zAYAusVTks",
+                                    "localVideoUri": null,
+                                    "pdfUrl": null,
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/4zAYAusVTks/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC41bzAqSYlx7rEbZMbQgFvVAclaA",
+                                    "description": "",
+                                    "scheduledDate": "",
+                                    "scheduledTime": "",
+                                    "chapters": [],
+                                    "mcqs": []
+                                }
+                            ],
+                            "subChapters": []
+                        },
+                        {
+                            "id": "ch-ch-50-c0c0",
+                            "number": "CH - 50",
+                            "title": "2FA Multi Factor Authentication",
+                            "items": [
+                                {
+                                    "id": "lec-q4U7SuKVuTI",
+                                    "type": "Lecture",
+                                    "title": "Day-44 2FA & Multi Factor Authentication Misconfiguration - Bug Bounty Free Course [Hindi]",
+                                    "date": "08 Dec 2026",
+                                    "duration": "1h 40m",
+                                    "youtubeVideoId": "q4U7SuKVuTI",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=q4U7SuKVuTI",
+                                    "localVideoUri": null,
+                                    "pdfUrl": null,
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/q4U7SuKVuTI/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDEv890WHYJm79nWxY_z5XC9bDZcQ",
+                                    "description": "",
+                                    "scheduledDate": "",
+                                    "scheduledTime": "",
+                                    "chapters": [],
+                                    "mcqs": []
+                                }
+                            ],
+                            "subChapters": []
+                        },
+                        {
+                            "id": "ch-ch-51-0f90",
+                            "number": "CH - 51",
+                            "title": "Mastering Nuclei Tool For",
+                            "items": [
+                                {
+                                    "id": "lec-qlP5GvuqhUE",
+                                    "type": "Lecture",
+                                    "title": "Day-45 Mastering Nuclei Tool For Finding Bugs Part 1 - Bug Bounty Free Course [Hindi]",
+                                    "date": "08 Dec 2026",
+                                    "duration": "1h 42m",
+                                    "youtubeVideoId": "qlP5GvuqhUE",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=qlP5GvuqhUE",
+                                    "localVideoUri": null,
+                                    "pdfUrl": null,
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/qlP5GvuqhUE/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD9AvSASpUdYkYOIoKoSa9uWSKp0g",
+                                    "description": "",
+                                    "scheduledDate": "",
+                                    "scheduledTime": "",
+                                    "chapters": [],
+                                    "mcqs": []
+                                }
+                            ],
+                            "subChapters": []
+                        },
+                        {
+                            "id": "ch-ch-52-7453",
+                            "number": "CH - 52",
+                            "title": "Mastering Nuclei",
+                            "items": [
+                                {
+                                    "id": "lec-Yu8KSwIJnNs",
+                                    "type": "Lecture",
+                                    "title": "Day-46 Mastering Nuclei - Creating Custom Templates Part 2 - Bug Bounty Free Course [ Hindi ]",
+                                    "date": "08 Dec 2026",
+                                    "duration": "1h 34m",
+                                    "youtubeVideoId": "Yu8KSwIJnNs",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=Yu8KSwIJnNs",
+                                    "localVideoUri": null,
+                                    "pdfUrl": null,
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/Yu8KSwIJnNs/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLABzLUFPToNqPoj_sG_QsORWaVM3w",
+                                    "description": "",
+                                    "scheduledDate": "",
+                                    "scheduledTime": "",
+                                    "chapters": [],
+                                    "mcqs": []
+                                }
+                            ],
+                            "subChapters": []
+                        },
+                        {
+                            "id": "ch-ch-53-fa42",
+                            "number": "CH - 53",
+                            "title": "XXE XML External Entity",
+                            "items": [
+                                {
+                                    "id": "lec-VBP2aOxNYN4",
+                                    "type": "Lecture",
+                                    "title": "Day-47 XXE (XML External Entity) Injection Vulnerability - Bug Bounty Free Course [ Hindi ]",
+                                    "date": "08 Dec 2026",
+                                    "duration": "1h 17m",
+                                    "youtubeVideoId": "VBP2aOxNYN4",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=VBP2aOxNYN4",
+                                    "localVideoUri": null,
+                                    "pdfUrl": null,
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/VBP2aOxNYN4/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAiS_nv9IuZy6bhrDdVu5h94u6-yA",
+                                    "description": "",
+                                    "scheduledDate": "",
+                                    "scheduledTime": "",
+                                    "chapters": [],
+                                    "mcqs": []
+                                }
+                            ],
+                            "subChapters": []
+                        },
+                        {
+                            "id": "ch-ch-54-2b66",
+                            "number": "CH - 54",
+                            "title": "API Testing",
+                            "items": [
+                                {
+                                    "id": "lec-oQ-7VaxMnNs",
+                                    "type": "Lecture",
+                                    "title": "Day-48 API Testing Part 1 - Bug Bounty Free Course [ Hindi ]",
+                                    "date": "08 Dec 2026",
+                                    "duration": "1h 53m",
+                                    "youtubeVideoId": "oQ-7VaxMnNs",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=oQ-7VaxMnNs",
+                                    "localVideoUri": null,
+                                    "pdfUrl": null,
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/oQ-7VaxMnNs/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC5e5o9GlMpJdXd0qjozvoDoOK2-g",
+                                    "description": "",
+                                    "scheduledDate": "",
+                                    "scheduledTime": "",
+                                    "chapters": [],
+                                    "mcqs": []
+                                },
+                                {
+                                    "id": "lec-ivUTshDv7uI",
+                                    "type": "Lecture",
+                                    "title": "Day-49 API Testing Part 2 - Bug Bounty Free Course [ Hindi ]",
+                                    "date": "08 Dec 2026",
+                                    "duration": "1h 30m",
+                                    "youtubeVideoId": "ivUTshDv7uI",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=ivUTshDv7uI",
+                                    "localVideoUri": null,
+                                    "pdfUrl": null,
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/ivUTshDv7uI/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDgJTmOz0Jt8-hCYGEbO8lbRQOgbg",
+                                    "description": "",
+                                    "scheduledDate": "",
+                                    "scheduledTime": "",
+                                    "chapters": [],
+                                    "mcqs": []
+                                }
+                            ],
+                            "subChapters": []
+                        },
+                        {
+                            "id": "ch-ch-55-1b6b",
+                            "number": "CH - 55",
+                            "title": "JWT Attack",
+                            "items": [
+                                {
+                                    "id": "lec-mUpSuINhYl4",
+                                    "type": "Lecture",
+                                    "title": "Day-50 JWT Attack - JSON Web Tokens Part 1 - Bug Bounty Free Course [ Hindi ]",
+                                    "date": "08 Dec 2026",
+                                    "duration": "1h 30m",
+                                    "youtubeVideoId": "mUpSuINhYl4",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=mUpSuINhYl4",
+                                    "localVideoUri": null,
+                                    "pdfUrl": null,
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/mUpSuINhYl4/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBVfD0aUrfyBDVU0lXObrG-f1VRkQ",
+                                    "description": "",
+                                    "scheduledDate": "",
+                                    "scheduledTime": "",
+                                    "chapters": [],
+                                    "mcqs": []
+                                }
+                            ],
+                            "subChapters": []
+                        },
+                        {
+                            "id": "ch-ch-56-4667",
+                            "number": "CH - 56",
+                            "title": "Live Bug Bounty Hunting",
+                            "items": [
+                                {
+                                    "id": "lec-jmapZGHE-HI",
+                                    "type": "Lecture",
+                                    "title": "Day-51 Live Bug Bounty Hunting - JSON Web Tokens Part 2 - Bug Bounty Free Course [ Hindi ]",
+                                    "date": "08 Dec 2026",
+                                    "duration": "2h 33m",
+                                    "youtubeVideoId": "jmapZGHE-HI",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=jmapZGHE-HI",
+                                    "localVideoUri": null,
+                                    "pdfUrl": null,
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/jmapZGHE-HI/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB5fZ2u-bkqGZBQgwXhFapedUgjIA",
+                                    "description": "",
+                                    "scheduledDate": "",
+                                    "scheduledTime": "",
+                                    "chapters": [],
+                                    "mcqs": []
+                                }
+                            ],
+                            "subChapters": []
+                        },
+                        {
+                            "id": "ch-ch-57-c69d",
+                            "number": "CH - 57",
+                            "title": "Live Bug Bounty",
+                            "items": [
+                                {
+                                    "id": "lec-Y4qw3sVbPRA",
+                                    "type": "Lecture",
+                                    "title": "Day-52 Live Bug Bounty - Hunting For Open Redirect - Bug Bounty Free Course [ Hindi ]",
+                                    "date": "08 Dec 2026",
+                                    "duration": "2h 26m",
+                                    "youtubeVideoId": "Y4qw3sVbPRA",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=Y4qw3sVbPRA",
+                                    "localVideoUri": null,
+                                    "pdfUrl": null,
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/Y4qw3sVbPRA/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAwP6eGu_rbIFH3UA-0QAqEbwyNgw",
+                                    "description": "",
+                                    "scheduledDate": "",
+                                    "scheduledTime": "",
+                                    "chapters": [],
+                                    "mcqs": []
+                                }
+                            ],
+                            "subChapters": []
+                        },
+                        {
+                            "id": "ch-ch-58-b16d",
+                            "number": "CH - 58",
+                            "title": "Hunter's Secrets To Find",
+                            "items": [
+                                {
+                                    "id": "lec-QtblKqX7fDo",
+                                    "type": "Lecture",
+                                    "title": "Day-53  - Hunter's Secrets To Find Valid Bugs Quickly - Bug Bounty Free Course [ Hindi ]",
+                                    "date": "08 Dec 2026",
+                                    "duration": "1h 33m",
+                                    "youtubeVideoId": "QtblKqX7fDo",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=QtblKqX7fDo",
+                                    "localVideoUri": null,
+                                    "pdfUrl": null,
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/QtblKqX7fDo/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDnA7BzI7759yzs2qJf83DrNZzt_A",
+                                    "description": "",
+                                    "scheduledDate": "",
+                                    "scheduledTime": "",
+                                    "chapters": [],
+                                    "mcqs": []
+                                }
+                            ],
+                            "subChapters": []
+                        },
+                        {
+                            "id": "ch-ch-59-4be4",
+                            "number": "CH - 59",
+                            "title": "LLM Attacks Prompt Injection",
+                            "items": [
+                                {
+                                    "id": "lec-DANRXYsT4Bs",
+                                    "type": "Lecture",
+                                    "title": "Day-54 LLM Attacks & Prompt Injection Part 1 - Bug Bounty Free Course [ Hindi ]",
+                                    "date": "08 Dec 2026",
+                                    "duration": "1h 36m",
+                                    "youtubeVideoId": "DANRXYsT4Bs",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=DANRXYsT4Bs",
+                                    "localVideoUri": null,
+                                    "pdfUrl": null,
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/DANRXYsT4Bs/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC-afwMv63hEV1VZz9X98s60Yj7kw",
+                                    "description": "",
+                                    "scheduledDate": "",
+                                    "scheduledTime": "",
+                                    "chapters": [],
+                                    "mcqs": []
+                                },
+                                {
+                                    "id": "lec-oto79m9vwj8",
+                                    "type": "Lecture",
+                                    "title": "Day-55 LLM Attacks & Prompt Injection Practical Part 2 - Bug Bounty Free Course [ Hindi ]",
+                                    "date": "08 Dec 2026",
+                                    "duration": "1h 53m",
+                                    "youtubeVideoId": "oto79m9vwj8",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=oto79m9vwj8",
+                                    "localVideoUri": null,
+                                    "pdfUrl": null,
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/oto79m9vwj8/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDcOl3lel12BzSk59BjQ5F1OyxQqw",
+                                    "description": "",
+                                    "scheduledDate": "",
+                                    "scheduledTime": "",
+                                    "chapters": [],
+                                    "mcqs": []
+                                }
+                            ],
+                            "subChapters": []
+                        },
+                        {
+                            "id": "ch-ch-60-fe7a",
+                            "number": "CH - 60",
+                            "title": "Bug Bounty Live Doubt",
+                            "items": [
+                                {
+                                    "id": "lec-NNEQcupHM04",
+                                    "type": "Lecture",
+                                    "title": "#3 Bug Bounty Live Doubt Session - Bug Bounty Free Course [ Hindi ]",
+                                    "date": "08 Dec 2026",
+                                    "duration": "1h 28m",
+                                    "youtubeVideoId": "NNEQcupHM04",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=NNEQcupHM04",
+                                    "localVideoUri": null,
+                                    "pdfUrl": null,
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/NNEQcupHM04/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBiauER09686ISm6b7MLN_IUVSsng",
+                                    "description": "",
+                                    "scheduledDate": "",
+                                    "scheduledTime": "",
+                                    "chapters": [],
+                                    "mcqs": []
+                                }
+                            ],
+                            "subChapters": []
+                        },
+                        {
+                            "id": "ch-ch-61-3b8d",
+                            "number": "CH - 61",
+                            "title": "Session Vulnerabilities",
+                            "items": [
+                                {
+                                    "id": "lec-5r8HpOWgvGw",
+                                    "type": "Lecture",
+                                    "title": "Day-56 Session Vulnerabilities - Bug Bounty Free Course [ Hindi ]",
+                                    "date": "08 Dec 2026",
+                                    "duration": "3h 23m",
+                                    "youtubeVideoId": "5r8HpOWgvGw",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=5r8HpOWgvGw",
+                                    "localVideoUri": null,
+                                    "pdfUrl": null,
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/5r8HpOWgvGw/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDT2cgj_XKlSt_D5XuWgGKic_IcIw",
+                                    "description": "",
+                                    "scheduledDate": "",
+                                    "scheduledTime": "",
+                                    "chapters": [],
+                                    "mcqs": []
+                                }
+                            ],
+                            "subChapters": []
+                        },
+                        {
+                            "id": "ch-ch-62-a540",
+                            "number": "CH - 62",
+                            "title": "Web Sockets Vulnerabilities",
+                            "items": [
+                                {
+                                    "id": "lec-nbHIH42lUk4",
+                                    "type": "Lecture",
+                                    "title": "Day-57 Web Sockets Vulnerabilities - Bug Bounty Free Course [ Hindi ]",
+                                    "date": "08 Dec 2026",
+                                    "duration": "1h 55m",
+                                    "youtubeVideoId": "nbHIH42lUk4",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=nbHIH42lUk4",
+                                    "localVideoUri": null,
+                                    "pdfUrl": null,
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/nbHIH42lUk4/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAKogZXTyL0_ONWAMPoAzu3k2-8vA",
+                                    "description": "",
+                                    "scheduledDate": "",
+                                    "scheduledTime": "",
+                                    "chapters": [],
+                                    "mcqs": []
+                                }
+                            ],
+                            "subChapters": []
+                        },
+                        {
+                            "id": "ch-ch-63-a3f9",
+                            "number": "CH - 63",
+                            "title": "HTTP Request Smuggling",
+                            "items": [
+                                {
+                                    "id": "lec-QjgBCGInnIo",
+                                    "type": "Lecture",
+                                    "title": "Day-58 HTTP Request Smuggling | HTTP Desync Part 1 - Bug Bounty Free Course [ Hindi ]",
+                                    "date": "08 Dec 2026",
+                                    "duration": "2h 13m",
+                                    "youtubeVideoId": "QjgBCGInnIo",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=QjgBCGInnIo",
+                                    "localVideoUri": null,
+                                    "pdfUrl": null,
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/QjgBCGInnIo/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCEqeA7JQUIAAj16otrRRQeAwwHOw",
+                                    "description": "",
+                                    "scheduledDate": "",
+                                    "scheduledTime": "",
+                                    "chapters": [],
+                                    "mcqs": []
+                                },
+                                {
+                                    "id": "lec-D1rfuM2yfrU",
+                                    "type": "Lecture",
+                                    "title": "Day-59 HTTP Request Smuggling | HTTP Desync Part 2 - Bug Bounty Free Course [ Hindi ]",
+                                    "date": "08 Dec 2026",
+                                    "duration": "2h 25m",
+                                    "youtubeVideoId": "D1rfuM2yfrU",
+                                    "youtubeUrl": "https://www.youtube.com/watch?v=D1rfuM2yfrU",
+                                    "localVideoUri": null,
+                                    "pdfUrl": null,
+                                    "thumbnailUrl": "https://i.ytimg.com/vi/D1rfuM2yfrU/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCHolaC-IozshmeQS8YpB_2wph4ZA",
+                                    "description": "",
+                                    "scheduledDate": "",
+                                    "scheduledTime": "",
+                                    "chapters": [],
+                                    "mcqs": []
+                                }
+                            ],
+                            "subChapters": []
                         }
-                    ]
+                    ],
+                    "subTopics": []
                 }
             ]
         }
